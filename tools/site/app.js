@@ -704,7 +704,20 @@
     });
   }
 
-  var ownedFilter = { query: "", tier: "all" };
+  var ownedFilter = { query: "", tier: "all", ids: null };
+
+  function updateOwnedFilterNote() {
+    var note = document.getElementById("owned-recognize-note");
+    if (!note) return;
+    var active = ownedFilter.ids && ownedFilter.ids.size > 0;
+    note.hidden = !active;
+    if (active) {
+      setText(
+        "owned-recognize-text",
+        "スクショから検出した " + ownedFilter.ids.size + " 品目のみ表示中"
+      );
+    }
+  }
 
   function applyOwnedFilter() {
     var query = ownedFilter.query.trim().toLowerCase();
@@ -712,9 +725,11 @@
     var visible = 0;
     for (var i = 0; i < items.length; i++) {
       var item = items[i];
+      var id = item.querySelector("input[data-id]").dataset.id;
       var name = (item.getAttribute("data-name") || "").toLowerCase();
       var tier = item.getAttribute("data-tier");
       var show =
+        (!ownedFilter.ids || ownedFilter.ids.has(id)) &&
         (ownedFilter.tier === "all" || tier === ownedFilter.tier) &&
         (!query || name.indexOf(query) >= 0);
       item.hidden = !show;
@@ -727,6 +742,7 @@
   function resetOwnedFilter() {
     ownedFilter.query = "";
     ownedFilter.tier = "all";
+    ownedFilter.ids = null;
     var search = document.getElementById("owned-search");
     if (search) search.value = "";
     var buttons = document.querySelectorAll("#owned-tier-filter .tier-filter-btn");
@@ -735,6 +751,23 @@
       buttons[i].classList.toggle("is-active", active);
       buttons[i].setAttribute("aria-pressed", active ? "true" : "false");
     }
+    updateOwnedFilterNote();
+    applyOwnedFilter();
+  }
+
+  function setOwnedRecognizeFilter(ids) {
+    ownedFilter.ids = new Set(ids);
+    ownedFilter.query = "";
+    ownedFilter.tier = "all";
+    var search = document.getElementById("owned-search");
+    if (search) search.value = "";
+    var buttons = document.querySelectorAll("#owned-tier-filter .tier-filter-btn");
+    for (var i = 0; i < buttons.length; i++) {
+      var active = buttons[i].getAttribute("data-tier") === "all";
+      buttons[i].classList.toggle("is-active", active);
+      buttons[i].setAttribute("aria-pressed", active ? "true" : "false");
+    }
+    updateOwnedFilterNote();
     applyOwnedFilter();
   }
 
@@ -917,6 +950,56 @@
     var resetButton = document.getElementById("reset-owned");
     if (resetButton) resetButton.addEventListener("click", resetOwned);
 
+    var clearRecognizeFilter = document.getElementById("owned-recognize-clear");
+    if (clearRecognizeFilter) {
+      clearRecognizeFilter.addEventListener("click", function () {
+        ownedFilter.ids = null;
+        updateOwnedFilterNote();
+        applyOwnedFilter();
+      });
+    }
+
+    document.addEventListener("trickcal:apply-recognized", function (event) {
+      var ids = ((event.detail && event.detail.ids) || []).filter(function (id) {
+        return byId.has(id);
+      });
+      if (!ids.length) {
+        announce("検出した素材はこの計算では使いません");
+        return;
+      }
+      var quantities = (event.detail && event.detail.quantities) || {};
+      var applied = 0;
+      var missing = 0;
+      for (var qi = 0; qi < ids.length; qi++) {
+        var id = ids[qi];
+        var value = toCount(quantities[id]);
+        if (value > 0) {
+          state.owned[id] = value;
+          applied++;
+          var input = document.querySelector(
+            '#owned-body input[data-id="' + id + '"]'
+          );
+          if (input) input.value = String(value);
+        } else {
+          missing++;
+        }
+      }
+      if (applied) {
+        scheduleSave();
+        renderComputed();
+      }
+      openOwnedDialog("");
+      setOwnedRecognizeFilter(ids);
+      announce(
+        ids.length +
+          "品目をスクショから検出しました。" +
+          (applied ? applied + "件の所持数を反映しました。" : "") +
+          (missing
+            ? "残り" + missing + "件は所持数を入力してください"
+            : "")
+      );
+    });
+
     var openOwned = document.getElementById("open-owned");
     if (openOwned) {
       openOwned.addEventListener("click", function () {
@@ -939,6 +1022,7 @@
     }
 
     bindDialog(document.getElementById("owned-dialog"));
+    bindDialog(document.getElementById("recognize-dialog"));
     bindDialog(document.getElementById("info-dialog"));
 
     var ownedSearch = document.getElementById("owned-search");

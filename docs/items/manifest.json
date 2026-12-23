@@ -1,0 +1,513 @@
+[
+  {
+    "src": "Screenshot_2026.10.11_13.36.18.png",
+    "ocr": "加工しやすいホ",
+    "name": "加工しやすい木",
+    "file": "加工しやすい木.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.20.png",
+    "ocr": "固い石",
+    "name": "固い石",
+    "file": "固い石.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.22.png",
+    "ocr": "サラサラの鉄",
+    "name": "サラサラの鉄粉",
+    "file": "サラサラの鉄粉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.23.png",
+    "ocr": "ハリハリの箔",
+    "name": "バリバリの金箔",
+    "file": "バリバリの金箔.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.28.png",
+    "ocr": "キラキラのカラス",
+    "name": "キラキラのガラス",
+    "file": "キラキラのガラス.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.29.png",
+    "ocr": "やわらガ苗土",
+    "name": "やわらか粘土",
+    "file": "やわらか粘土.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.32.png",
+    "ocr": "湿っぽいの原",
+    "name": "湿っぽい紙の原料",
+    "file": "湿っぽい紙の原料.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.37.png",
+    "ocr": "再生プラスチック",
+    "name": "再生プラスチック",
+    "file": "再生プラスチック.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.39.png",
+    "ocr": "宝石の欠片",
+    "name": "宝石の欠片",
+    "file": "宝石の欠片.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.40.png",
+    "ocr": "虹の花の汁",
+    "name": "虹の花の汁",
+    "file": "虹の花の汁.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.42.png",
+    "ocr": "わわの市切れ",
+    "name": "ごわごわの布切れ",
+    "file": "ごわごわの布切れ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.43.png",
+    "ocr": "レザーウットの葉",
+    "name": "レザーウッドの葉",
+    "file": "レザーウッドの葉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.45.png",
+    "ocr": "ふわふわ綿",
+    "name": "ふわふわ綿",
+    "file": "ふわふわ綿.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.46.png",
+    "ocr": "ウインクウインク",
+    "name": "ウインクウインク",
+    "file": "ウインクウインク.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.48.png",
+    "ocr": "腫アイマスク",
+    "name": "睡眠アイマスク",
+    "file": "睡眠アイマスク.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.49.png",
+    "ocr": "",
+    "name": "銅の匙",
+    "file": "銅の匙.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.52.png",
+    "ocr": "曲かったもの",
+    "name": "曲がったもの",
+    "file": "曲がったもの.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.54.png",
+    "ocr": "尖っ針",
+    "name": "尖った針",
+    "file": "尖った針.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.56.png",
+    "ocr": "",
+    "name": "小麦粉",
+    "file": "小麦粉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.36.59.png",
+    "ocr": "",
+    "name": "卵",
+    "file": "卵.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.01.png",
+    "ocr": "鶏肉",
+    "name": "鶏肉",
+    "file": "鶏肉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.03.png",
+    "ocr": "果物",
+    "name": "果物",
+    "file": "果物.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.04.png",
+    "ocr": "チョつ",
+    "name": "チョコ",
+    "file": "チョコ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.06.png",
+    "ocr": "砂糖",
+    "name": "砂糖",
+    "file": "砂糖.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.08.png",
+    "ocr": "牛肉",
+    "name": "牛肉",
+    "file": "牛肉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.10.png",
+    "ocr": "",
+    "name": "魚",
+    "file": "魚.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.12.png",
+    "ocr": "黒くて硬い実",
+    "name": "黒くて硬い実",
+    "file": "黒くて硬い実.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.13.png",
+    "ocr": "雑穀",
+    "name": "雑穀",
+    "file": "雑穀.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.15.png",
+    "ocr": "野菜",
+    "name": "野菜",
+    "file": "野菜.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.16.png",
+    "ocr": "",
+    "name": "蜜",
+    "file": "蜜.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.19.png",
+    "ocr": "石能スハイス",
+    "name": "万能スパイス",
+    "file": "万能スパイス.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.21.png",
+    "ocr": "牛乳",
+    "name": "牛乳",
+    "file": "牛乳.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.22.png",
+    "ocr": "",
+    "name": "米",
+    "file": "米.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.24.png",
+    "ocr": "",
+    "name": "チーズ",
+    "file": "チーズ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.25.png",
+    "ocr": "ホの葉",
+    "name": "木の葉",
+    "file": "木の葉.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.27.png",
+    "ocr": "スプリンクル",
+    "name": "スプリンクル",
+    "file": "スプリンクル.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.28.png",
+    "ocr": "地球ガら来た",
+    "name": "地球から来た鉛",
+    "file": "地球から来た鉛.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.30.png",
+    "ocr": "ハラハラの基版",
+    "name": "バラバラの基版",
+    "file": "バラバラの基版.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.32.png",
+    "ocr": "らガ属",
+    "name": "柔らか金属",
+    "file": "柔らか金属.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.33.png",
+    "ocr": "手形",
+    "name": "手形",
+    "file": "手形.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.35.png",
+    "ocr": "つんつんセンマイ",
+    "name": "つんつんゼンマイ",
+    "file": "つんつんゼンマイ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.36.png",
+    "ocr": "曲かった針宝",
+    "name": "曲がった針金",
+    "file": "曲がった針金.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.38.png",
+    "ocr": "3W光釈剤",
+    "name": "3W光沢剤",
+    "file": "3W光沢剤.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.41.png",
+    "ocr": "ホイント節",
+    "name": "ポイント装飾",
+    "file": "ポイント装飾.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.43.png",
+    "ocr": "EGOフロック",
+    "name": "EGOブロック",
+    "file": "EGOブロック.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.44.png",
+    "ocr": "物の証",
+    "name": "本物の証",
+    "file": "本物の証.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.46.png",
+    "ocr": "コミッション使用権",
+    "name": "コミッション使用権",
+    "file": "コミッション使用権.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.48.png",
+    "ocr": "まるまるホタン",
+    "name": "まるまるボタン",
+    "file": "まるまるボタン.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.49.png",
+    "ocr": "ひらひらレース",
+    "name": "ひらひらレース",
+    "file": "ひらひらレース.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.51.png",
+    "ocr": "150Eの定規",
+    "name": "15cmの定規",
+    "file": "15cmの定規.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.52.png",
+    "ocr": "メープルシロップ",
+    "name": "メープルシロップ",
+    "file": "メープルシロップ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.54.png",
+    "ocr": "マクレト",
+    "name": "ヤクレト",
+    "file": "ヤクレト.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.56.png",
+    "ocr": "ナツツ盛り台わせ",
+    "name": "ナッツ盛り合わせ",
+    "file": "ナッツ盛り合わせ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.57.png",
+    "ocr": "バッテリーハック",
+    "name": "バッテリーパック",
+    "file": "バッテリーパック.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.37.59.png",
+    "ocr": "",
+    "name": "LED電球",
+    "file": "LED電球.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.01.png",
+    "ocr": "尖っ引",
+    "name": "尖った釘",
+    "file": "尖った釘.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.02.png",
+    "ocr": "弾ハネ",
+    "name": "弾性バネ",
+    "file": "弾性バネ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.03.png",
+    "ocr": "MリSIMチップ",
+    "name": "MUSIMチップ",
+    "file": "MUSIMチップ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.05.png",
+    "ocr": "こねこね祐土",
+    "name": "こねこね粘土",
+    "file": "こねこね粘土.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.06.png",
+    "ocr": "やわらガ市",
+    "name": "やわらか布",
+    "file": "やわらか布.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.08.png",
+    "ocr": "モカ綿",
+    "name": "モカ綿",
+    "file": "モカ綿.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.10.png",
+    "ocr": "光釈",
+    "name": "光沢紙",
+    "file": "光沢紙.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.11.png",
+    "ocr": "ネオンサイン",
+    "name": "ネオンサイン",
+    "file": "ネオンサイン.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.13.png",
+    "ocr": "名人の設計図",
+    "name": "名人の設計図",
+    "file": "名人の設計図.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.14.png",
+    "ocr": "高品質イラスト",
+    "name": "高品質イラスト",
+    "file": "高品質イラスト.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.16.png",
+    "ocr": "節的なレース",
+    "name": "致命的なレース",
+    "file": "致命的なレース.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.17.png",
+    "ocr": "全な針",
+    "name": "安全な針",
+    "file": "安全な針.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.19.png",
+    "ocr": "感コア",
+    "name": "感性コア",
+    "file": "感性コア.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.20.png",
+    "ocr": "徹夜アイマスク",
+    "name": "徹夜アイマスク",
+    "file": "徹夜アイマスク.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.38.22.png",
+    "ocr": "の匙",
+    "name": "金の匙",
+    "file": "金の匙.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.49.16.png",
+    "ocr": "メシマー",
+    "name": "メジャー",
+    "file": "メジャー.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.49.19.png",
+    "ocr": "キやラのハンコ",
+    "name": "キャラのハンコ",
+    "file": "キャラのハンコ.png",
+    "status": "ok"
+  },
+  {
+    "src": "Screenshot_2026.10.11_13.49.23.png",
+    "ocr": "s電子半導体",
+    "name": "S電子半導体",
+    "file": "S電子半導体.png",
+    "status": "ok"
+  }
+]
